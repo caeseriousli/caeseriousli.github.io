@@ -8,7 +8,7 @@ I am interested in high dimensional statistical models, machine learning algorit
 
 ---
 
-### Current Projects
+### Project Highlights
 
 [Mammalian DNA Methylation Array](https://doi.org/10.1101/2021.01.07.425637)
 <img src="images/chip_paper.png?raw=true"/>
