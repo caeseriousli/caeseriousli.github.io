@@ -2,21 +2,19 @@
 
 ### Introduction
 
-I am a second year Ph.D. student in [Department of Biostatistics](https://biostat.ucla.edu), at [University of California, Los Angeles](https://www.ucla.edu). I conduct research with Dr. Steve Horvath, [Department of Human Genetics, School of Medicine](https://medschool.ucla.edu/human-genetics), [UCLA](https://www.ucla.edu).
+I am a biostatistician working in medical device and pharma research. I'm currently into local LLM and practical AI integration in biomedical industries. 
 
-I am interested in high dimensional statistical models, machine learning algorithms, variable selections, and their applications to DNA methylation data.
+I graduated with a Ph.D. in [biostatistics](https://biostat.ucla.edu) from [University of California, Los Angeles](https://www.ucla.edu). 
+I conducted research with my doctoral advisors Dr. Steve Horvath, [Department of Human Genetics, School of Medicine](https://medschool.ucla.edu/human-genetics) 
+and Dr. Gang Li, [Department of Biostatistics](https://ph.ucla.edu/departments/biostatistics). I co-first-authored a Science Magazine publication regarding large DNA methylation data classification, sparse modeling and revolutionary tree analyses. I first-authored a novel Poisson graphical model for analyzing large RNA-seq data and published the corresponding R package implemented in C++ on Github (caeseriousli/prBARgraph), and co-authored 20+ publications (Google Scholar list <https://scholar.google.com/citations?user=pGrR31gAAAAJ&hl=en>).
 
----
-
-### Project Highlights
-
-[Mammalian DNA Methylation Array](https://doi.org/10.1101/2021.01.07.425637)
-<img src="images/chip_paper.png?raw=true"/>
+I enjoy working with high dimensional modeling, sparse modeling, machine learning algorithms (tree-based methods, deep learning, and other classfication learning), variable selection, and their applications to large genetics and health data. Programming languages: Python, R, some C++. I'm passionate about learning programming languages, new ML packages, and cool new techs on my own. And I love sharing, teching, and discussing what I learn with my peers (see my computing workshops link).
 
 ---
 
-[Epigenetic Predictors of Mammalian Lifespans](/images/mammal_predictors.jpg)
-<img src="images/mammal_predictors.jpg?raw=true"/>
+### For project highlights and more please visit <https://caeseriousli.github.io>.
+
+---
 
 To source R packages that I developed, use devtools package:
 
